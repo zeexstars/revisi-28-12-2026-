@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="Ilustrasi Pangsit Ayam Pangsit Sodaap">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F9EDCF" />
+    </radialGradient>
+    <linearGradient id="bowlGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DF4066" />
+      <stop offset="100%" stop-color="#651B2C" />
+    </linearGradient>
+    <linearGradient id="dumplingGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF5DC" />
+      <stop offset="100%" stop-color="#F3C98B" />
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="480" rx="28" fill="url(#bgGlow)" />
+  <circle cx="520" cy="95" r="72" fill="#DF4066" opacity="0.12" />
+  <circle cx="110" cy="390" r="95" fill="#DF4066" opacity="0.1" />
+
+  <!-- Steam -->
+  <path d="M240 120c-12-22 14-35 2-58" fill="none" stroke="#DF4066" stroke-width="5" stroke-linecap="round" opacity="0.45" />
+  <path d="M320 105c-14-24 14-38 2-62" fill="none" stroke="#DF4066" stroke-width="5" stroke-linecap="round" opacity="0.55" />
+  <path d="M400 125c-10-20 14-32 2-54" fill="none" stroke="#DF4066" stroke-width="5" stroke-linecap="round" opacity="0.45" />
+
+  <!-- Shadow -->
+  <ellipse cx="320" cy="385" rx="195" ry="30" fill="#651B2C" opacity="0.16" />
+
+  <!-- Chili oil pool -->
+  <ellipse cx="320" cy="245" rx="180" ry="56" fill="#C92A3E" />
+  <ellipse cx="320" cy="242" rx="160" ry="44" fill="#E64A33" opacity="0.7" />
+
+  <!-- Dumpling 1 (Left) -->
+  <g transform="translate(175 170) rotate(-10)">
+    <path d="M18 70 C10 30, 55 8, 92 22 C125 35, 132 72, 108 86 C75 102, 26 98, 18 70Z" fill="url(#dumplingGrad)" stroke="#D99B52" stroke-width="3" />
+    <path d="M34 32 Q55 44 68 26 Q85 45 102 32" fill="none" stroke="#D99B52" stroke-width="2.5" stroke-linecap="round" />
+  </g>
+
+  <!-- Dumpling 2 (Right) -->
+  <g transform="translate(330 165) rotate(12)">
+    <path d="M18 70 C10 30, 55 8, 92 22 C125 35, 132 72, 108 86 C75 102, 26 98, 18 70Z" fill="url(#dumplingGrad)" stroke="#D99B52" stroke-width="3" />
+    <path d="M34 32 Q55 44 68 26 Q85 45 102 32" fill="none" stroke="#D99B52" stroke-width="2.5" stroke-linecap="round" />
+  </g>
+
+  <!-- Dumpling 3 (Center Front) -->
+  <g transform="translate(245 190)">
+    <path d="M16 74 C6 28, 60 4, 102 20 C138 34, 146 76, 118 92 C82 108, 28 104, 16 74Z" fill="url(#dumplingGrad)" stroke="#D99B52" stroke-width="3" />
+    <path d="M34 32 Q58 46 74 26 Q94 46 112 32" fill="none" stroke="#D99B52" stroke-width="3" stroke-linecap="round" />
+    <!-- Chili oil drizzle -->
+    <circle cx="64" cy="58" r="6" fill="#C92A3E" />
+    <circle cx="88" cy="64" r="4.5" fill="#C92A3E" />
+    <circle cx="76" cy="74" r="3.5" fill="#DF4066" />
+  </g>
+
+  <!-- Nori & Rawit Garnish -->
+  <rect x="260" y="210" width="20" height="7" rx="2" transform="rotate(-20 260 210)" fill="#243B2B" />
+  <rect x="342" y="218" width="22" height="7" rx="2" transform="rotate(24 342 218)" fill="#243B2B" />
+  <rect x="305" y="198" width="16" height="6" rx="2" transform="rotate(8 305 198)" fill="#243B2B" />
+  <circle cx="290" cy="245" r="7" fill="#E63946" />
+  <circle cx="290" cy="245" r="3" fill="#F9EDCF" />
+  <circle cx="356" cy="246" r="6.5" fill="#E63946" />
+  <circle cx="356" cy="246" r="2.5" fill="#F9EDCF" />
+  <circle cx="235" cy="250" r="6" fill="#3B873E" />
+
+  <!-- Modern Pink Bowl -->
+  <path d="M125 245 Q320 292 515 245 L475 352 Q320 398 165 352 Z" fill="url(#bowlGrad)" />
+  <path d="M125 245 Q320 288 515 245 Q320 268 125 245Z" fill="#FFFFFF" opacity="0.25" />
+  <rect x="242" y="302" width="156" height="32" rx="16" fill="#FFFFFF" />
+  <text x="320" y="323" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="800" font-size="14" fill="#651B2C">FRESH • PEDAS • NAGIH</text>
+
+  <!-- Top Pill -->
+  <rect x="24" y="22" width="220" height="32" rx="16" fill="#DF4066" />
+  <text x="134" y="42" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="600" font-size="12" fill="#FFFFFF">CONTOH VISUAL PRODUK</text>
+</svg>

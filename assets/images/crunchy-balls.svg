@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="Ilustrasi Crunchy Balls Pangsit Sodaap">
+  <rect width="640" height="480" rx="28" fill="#FFF9EC" />
+  <circle cx="500" cy="110" r="95" fill="#DF4066" opacity="0.12" />
+  <circle cx="130" cy="370" r="85" fill="#F9EDCF" />
+
+  <ellipse cx="320" cy="392" rx="150" ry="26" fill="#651B2C" opacity="0.16" />
+
+  <!-- Snack Cup -->
+  <path d="M210 210 L430 210 L395 378 L245 378 Z" fill="#DF4066" />
+  <rect x="250" y="266" width="140" height="36" rx="18" fill="#FFFFFF" />
+  <text x="320" y="289" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="800" font-size="13" fill="#651B2C">CRUNCHY BALLS</text>
+
+  <!-- 5 Crispy Golden Balls -->
+  <g fill="#F4A236" stroke="#C87414" stroke-width="3">
+    <circle cx="255" cy="182" r="36" />
+    <circle cx="320" cy="155" r="38" />
+    <circle cx="385" cy="182" r="36" />
+    <circle cx="286" cy="212" r="34" />
+    <circle cx="354" cy="212" r="34" />
+  </g>
+
+  <!-- Crispy texture dots -->
+  <g fill="#FFE19C" opacity="0.85">
+    <circle cx="248" cy="172" r="4" />
+    <circle cx="268" cy="184" r="3" />
+    <circle cx="312" cy="144" r="4.5" />
+    <circle cx="332" cy="160" r="3.5" />
+    <circle cx="378" cy="174" r="4" />
+    <circle cx="294" cy="204" r="3.5" />
+    <circle cx="358" cy="204" r="4" />
+  </g>
+
+  <!-- Cheese & Bangkok Drizzle -->
+  <path d="M250 185 Q285 160 318 188 Q352 155 385 184" fill="none" stroke="#FFD166" stroke-width="7" stroke-linecap="round" />
+  <path d="M270 205 Q320 182 370 206" fill="none" stroke="#E63946" stroke-width="5" stroke-linecap="round" />
+
+  <rect x="24" y="22" width="235" height="32" rx="16" fill="#DF4066" />
+  <text x="141" y="42" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="600" font-size="12" fill="#FFFFFF">5 PCS • SAUS BANGKOK</text>
+</svg>

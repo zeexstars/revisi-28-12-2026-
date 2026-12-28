@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="Ilustrasi Pangsit Nori Pangsit Sodaap">
+  <rect width="640" height="480" rx="28" fill="#F9EDCF" />
+  <circle cx="520" cy="360" r="95" fill="#DF4066" opacity="0.1" />
+  <ellipse cx="320" cy="384" rx="185" ry="28" fill="#651B2C" opacity="0.15" />
+
+  <!-- White Bowl -->
+  <path d="M135 245 Q320 288 505 245 L465 352 Q320 392 175 352 Z" fill="#FFFFFF" stroke="#DF4066" stroke-width="5" />
+  <ellipse cx="320" cy="245" rx="175" ry="44" fill="#FFF7E2" />
+
+  <!-- Dumplings with generous Nori -->
+  <g fill="#F8D89A" stroke="#D99B52" stroke-width="3">
+    <ellipse cx="245" cy="224" rx="54" ry="34" transform="rotate(-12 245 224)" />
+    <ellipse cx="385" cy="222" rx="54" ry="34" transform="rotate(14 385 222)" />
+    <ellipse cx="315" cy="236" rx="58" ry="36" />
+  </g>
+
+  <!-- Nori strips -->
+  <g fill="#1F3A26">
+    <rect x="225" y="206" width="24" height="8" rx="2" transform="rotate(-18 225 206)" />
+    <rect x="298" y="218" width="28" height="9" rx="2" transform="rotate(12 298 218)" />
+    <rect x="330" y="208" width="22" height="8" rx="2" transform="rotate(-24 330 208)" />
+    <rect x="372" y="214" width="24" height="8" rx="2" transform="rotate(20 372 214)" />
+    <rect x="274" y="238" width="20" height="7" rx="2" transform="rotate(8 274 238)" />
+  </g>
+
+  <rect x="24" y="22" width="220" height="32" rx="16" fill="#DF4066" />
+  <text x="134" y="42" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="600" font-size="12" fill="#FFFFFF">PANGSIT NORI • HALAL</text>
+</svg>

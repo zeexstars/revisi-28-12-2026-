@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="Ilustrasi Cheese Bomb Pangsit Sodaap">
+  <rect width="640" height="480" rx="28" fill="#F9EDCF" />
+  <circle cx="140" cy="110" r="85" fill="#DF4066" opacity="0.1" />
+  <circle cx="520" cy="360" r="95" fill="#DF4066" opacity="0.12" />
+
+  <!-- Tray -->
+  <ellipse cx="320" cy="368" rx="210" ry="34" fill="#651B2C" opacity="0.15" />
+  <rect x="130" y="260" width="380" height="98" rx="24" fill="#FFFFFF" stroke="#DF4066" stroke-width="5" />
+  <rect x="152" y="274" width="336" height="66" rx="16" fill="#FFF7E2" />
+
+  <!-- Two Cheese Bomb Dumplings -->
+  <g transform="translate(175 155)">
+    <path d="M18 90 C8 35, 65 10, 112 28 C148 44, 152 94, 120 110 C82 126, 26 118, 18 90Z" fill="#F7CE76" stroke="#D4953A" stroke-width="3.5" />
+    <!-- Melted Cheese Sauce -->
+    <path d="M35 44 Q72 22 108 42 Q118 68 95 62 Q78 88 64 62 Q40 76 35 44Z" fill="#FFC83D" />
+    <path d="M52 54 Q76 74 96 52" fill="none" stroke="#E85D04" stroke-width="5" stroke-linecap="round" />
+  </g>
+
+  <g transform="translate(310 155)">
+    <path d="M18 90 C8 35, 65 10, 112 28 C148 44, 152 94, 120 110 C82 126, 26 118, 18 90Z" fill="#F7CE76" stroke="#D4953A" stroke-width="3.5" />
+    <path d="M35 44 Q72 22 108 42 Q118 68 95 62 Q78 88 64 62 Q40 76 35 44Z" fill="#FFC83D" />
+    <path d="M48 54 Q72 72 94 50" fill="none" stroke="#DF4066" stroke-width="5" stroke-linecap="round" />
+  </g>
+
+  <!-- Bangkok Sauce Cup -->
+  <g transform="translate(435 205)">
+    <path d="M12 18 L78 18 L70 58 L20 58 Z" fill="#FFFFFF" stroke="#651B2C" stroke-width="3" />
+    <ellipse cx="45" cy="18" rx="33" ry="10" fill="#E63946" />
+    <circle cx="38" cy="17" r="2.5" fill="#F9EDCF" />
+    <circle cx="52" cy="19" r="2" fill="#F9EDCF" />
+  </g>
+
+  <rect x="24" y="22" width="235" height="32" rx="16" fill="#651B2C" />
+  <text x="141" y="42" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="600" font-size="12" fill="#FFFFFF">SIGNATURE • CHEESE BOMB</text>
+</svg>
