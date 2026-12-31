@@ -4,7 +4,7 @@
  * File draft terpisah dari data.js agar versi lama tetap aman.
  * Memuat seluruh revisi poin A - F:
  * - Revisi Keunggulan & Historical Product ("DARI TIGARAKSA UNTUK SEMUA")
- * - Penyesuaian rincian fasilitas & catatan wajib chiller/freezer mandiri
+ * - Penyesuaian rincian fasilitas paket kemitraan
  * - KITCHEN EQUIPMENT DAN PRODUK (BOX PENYIMPANAN PANGSIT – KAPASITAS 6 PCS.)
  * - SERAGAM DAN PERALATAN KEBERSIHAN
  * - BREAK-EVEN POINT (BEP) & Target Awal Penjualan dan Simulasi Keuntungan
@@ -121,7 +121,7 @@ window.PANGSIT_SODAAP_DATA = {
         "Paket Cashier & POS (Tablet Android, laci kasir, printer & aplikasi POS)",
         "Seragam karyawan, peralatan kebersihan, serta perangkat safety (APAR & 2 CCTV)",
         "Bahan baku & kemasan awal senilai Rp2.000.000/booth",
-        "Training karyawan, SOP lengkap, materi promosi & dukungan pembukaan outlet"
+        "Training karyawan, SOP lengkap, materi promosi & pendampingan selama kontrak masih berlaku"
       ],
       waMessage:
         "Halo Tim Pangsit Sodaap, saya tertarik dengan PAKET BRONZE (1 Booth - Rp49.000.000) Kemitraan Self Management. Mohon kirimkan format data calon mitra untuk konsultasi lebih lanjut."
@@ -141,7 +141,7 @@ window.PANGSIT_SODAAP_DATA = {
         "2 set Cashier & POS terintegrasi untuk pantau performa multi-outlet",
         "2 set seragam, peralatan kebersihan & perangkat safety (APAR + CCTV)",
         "Bahan baku & kemasan awal senilai Rp2.000.000 per booth (total Rp4.000.000)",
-        "Training tim, SOP terstandar, dukungan marketing & monitoring pusat"
+        "Training tim, SOP terstandar, dukungan marketing & pendampingan selama kontrak masih berlaku"
       ],
       waMessage:
         "Halo Tim Pangsit Sodaap, saya tertarik dengan PAKET SILVER (2 Booth - Rp89.000.000) Kemitraan Self Management. Mohon kirimkan format data calon mitra untuk konsultasi lebih lanjut."
@@ -160,7 +160,7 @@ window.PANGSIT_SODAAP_DATA = {
         "3 set Cashier & POS untuk kontrol omzet dan stok 3 outlet sekaligus",
         "3 set seragam, peralatan kebersihan & perangkat safety lengkap",
         "Bahan baku & kemasan awal senilai Rp2.000.000 per booth (total Rp6.000.000)",
-        "Prioritas pendampingan ekspansi, evaluasi berkala & dukungan promosi"
+        "Prioritas pendampingan ekspansi, evaluasi berkala & pendampingan selama kontrak masih berlaku"
       ],
       waMessage:
         "Halo Tim Pangsit Sodaap, saya tertarik dengan PAKET GOLD (3 Booth - Rp129.000.000) Kemitraan Self Management. Mohon kirimkan format data calon mitra untuk konsultasi lebih lanjut."
@@ -173,7 +173,6 @@ window.PANGSIT_SODAAP_DATA = {
       code: "A",
       title: "Booth, Branding & Fasilitas Outlet",
       count: "5 Item",
-      note: "MITRA WAJIB MENYEDIAKAN CHILLER/FREEZER SECARA MANDIRI.",
       items: [
         "Booth Pangsit Sodaap (uk. 250 × 150 × 200 cm) — 1 unit",
         "Papan akrilik promo — 1 unit",
@@ -504,12 +503,7 @@ window.PANGSIT_SODAAP_DATA = {
     {
       question: "Berapa harga paket kemitraannya dan apa saja fasilitasnya?",
       answer:
-        "Tersedia 3 paket: Bronze Rp49.000.000 (1 booth), Silver Rp89.000.000 (2 booth), dan Gold Rp129.000.000 (3 booth). Sudah mencakup booth kontainer, Cashier & POS, Kitchen Equipment dan Produk, Seragam dan Peralatan Kebersihan (termasuk APAR & CCTV), bahan baku awal Rp2.000.000/booth, training, serta SOP. Catatan penting: mitra wajib menyediakan chiller/freezer secara mandiri."
-    },
-    {
-      question: "Apakah chiller/freezer termasuk di dalam paket kemitraan?",
-      answer:
-        "Tidak. Chiller/freezer tidak termasuk dalam fasilitas paket Bronze, Silver, maupun Gold. Mitra wajib menyediakan chiller/freezer secara mandiri."
+        "Tersedia 3 paket: Bronze Rp49.000.000 (1 booth), Silver Rp89.000.000 (2 booth), dan Gold Rp129.000.000 (3 booth). Sudah mencakup booth kontainer, Cashier & POS, Kitchen Equipment dan Produk, Seragam dan Peralatan Kebersihan (termasuk APAR & CCTV), bahan baku awal Rp2.000.000/booth, training, SOP, serta pendampingan selama kontrak masih berlaku."
     },
     {
       question: "Bagaimana ketentuan masa kontrak, perpanjangan, royalty, dan biaya layanan pusat?",
